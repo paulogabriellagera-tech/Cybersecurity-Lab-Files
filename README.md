@@ -1,11 +1,11 @@
 # Cybersecurity Laboratory Files
 
-This repository contains downloadable resources used in the **Cybersecurity Laboratory Manual**. The materials are intended to support guided hands-on exercises in cloud security, digital forensics, threat intelligence, and incident response.
+This repository contains downloadable resources used in the **Cybersecurity Laboratory Manual**. The materials are intended to support guided  hands-on exercises in cloud security, digital forensics, threat intelligence, and incident response.
 
 ---
 
 ## Repository Contents
-
+ 
 | File | Description |
 |------|-------------|
 | **Phase_0_Workspace_Setup.zip** | Initial workspace package containing the required folder structure and mock datasets for the laboratory exercises. |
